@@ -1,0 +1,4 @@
+node_modules
+*.unity3d
+input
+output

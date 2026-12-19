@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "lzma1": "^0.8.0",
+    "smart-buffer": "^4.2.0"
+  },
+  "type": "commonjs"
+}
